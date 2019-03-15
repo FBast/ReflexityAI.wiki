@@ -1,27 +1,18 @@
 # How to start using xNodeUtilityAI
 
-- Firstly, download the last release and import it into your Unity Project
+- Firstly, download the last release and import it into your Unity Project.
+- Create a script MyAIBrain inheriting from AbstractAIBrain.
+- Create a script MyAIComponent inheriting from AbstractAIComponent and add it to your GameObject.
+- Create scripts inheriting from SimpleActionNode, SimpleEntryNode or CollectionEntryNode.
+- Create a MyAIBrain using Unity ScriptableObject contextual menu.
+- Add your custom nodes on the Node graph with UtilityNode and OptionNode.
+- ...
+- Make profit !
 
-- Create a MyAIBrain inheriting from AbstractAIBrain
+## AI Brain
+The AI Brain allow you to create a graph to link into your AI Component.
 
-`
-[CreateAssetMenu(fileName = "MyAIBrain ", menuName = "AI/MyAIBrain ")]
-public class MyAIBrain : AbstractAIBrain {}
-`
-
-- Create a MyAIComponent inheriting from AbstractAIComponent and add it to your GameObject
-
-`
-public class MyAIComponent : AbstractAIComponent {
-        // External References Here
-        private void Start() {
-            InvokeRepeating("ThinkAndAct", 0, 0.1f);
-        }
-        private void ThinkAndAct() {
-            AIOption option = ChooseOption();
-            if (option == null) return;
-            option.ExecuteActions(this);
-        }
-    }
-`
+## AI Component
+The AI Component allow you to transfer contextual information to your Entry and Action nodes.
+Moreover it allow you to retrieve the best choosen option using the ChooseOption() method and to execute the linked action with the ExecuteActions(this) method.
 
