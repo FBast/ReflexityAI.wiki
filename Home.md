@@ -24,7 +24,9 @@ Moreover it allow you to retrieve the best choosen option using the ChooseOption
 ```
     public class MyAIComponent : AbstractAIComponent {
         
-        // External References here
+        // Your custom references here
+        public Soldier soldier;
+        // End of custom references
 
         private void Start() {
             InvokeRepeating("ThinkAndAct", 0, 0.1f);
@@ -39,12 +41,22 @@ Moreover it allow you to retrieve the best choosen option using the ChooseOption
     }
 ```
 
-## The Entry Nodes
-You can create entry node to provide data to your utility AI, for this just inherit from SimpleEntryNode and override the ValueProvider method :
+## Simple Entry Nodes
+You can create entry node to provide data to your utility AI, for this you can inherit from SimpleEntryNode and override the ValueProvider method :
 
 ```
         protected override int ValueProvider(AbstractAIComponent context) {
-            CubeAIComponent cubeAiComponent = (CubeAIComponent) context;
-            return cubeAiComponent.CubeEntity.CurrentHp;
+            MyAIComponent myAiComponent= (MyAIComponent) context;
+            return myAiComponent.soldier.CurrentHp;
+        }
+```
+
+## Simple Action Nodes
+You can create action node to execute action based on your context, for this you can inherit from ActionEntryNode and override the Execute method :
+
+```
+        public override void Execute(AbstractAIComponent context, AIData aiData) {
+            MyAIComponent myAiComponent= (MyAIComponent) context;
+            myAiComponent.soldier.Heal();
         }
 ```
