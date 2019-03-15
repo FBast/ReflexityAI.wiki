@@ -9,6 +9,8 @@
 - ...
 - Make profit !
 
+***
+
 ## AI Brain
 The AI Brain allow you to create a graph to link into your AI Component.
 
@@ -16,6 +18,8 @@ The AI Brain allow you to create a graph to link into your AI Component.
     [Serializable, CreateAssetMenu(fileName = "CubeAIBrain", menuName = "AI/CubeAIBrain")]
     public class CubeAIBrain : AbstractAIBrain {}
 ```
+
+***
 
 ## AI Component
 The AI Component allow you to transfer contextual information to your Entry and Action nodes.
@@ -41,6 +45,8 @@ Moreover it allow you to retrieve the best choosen option using the ChooseOption
     }
 ```
 
+***
+
 ## Simple Entry Nodes
 You can create entry node to provide data to your utility AI, for this you can inherit from SimpleEntryNode and override the ValueProvider method :
 
@@ -50,6 +56,8 @@ You can create entry node to provide data to your utility AI, for this you can i
             return myAiComponent.soldier.CurrentHp;
         }
 ```
+
+***
 
 ## Simple Action Nodes
 You can create action node to execute action based on your context, for this you can inherit from ActionEntryNode and override the Execute method :
