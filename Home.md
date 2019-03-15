@@ -5,6 +5,7 @@
 - Create a MyAIBrain inheriting from AbstractAIBrain
 
 `[CreateAssetMenu(fileName = "MyAIBrain ", menuName = "AI/MyAIBrain ")]
+
 public class MyAIBrain : AbstractAIBrain {}`
 
 - Create a MyAIComponent inheriting from AbstractAIComponent and add it to your GameObject
