@@ -11,7 +11,8 @@ public class MyAIBrain : AbstractAIBrain {}
 
 - Create a MyAIComponent inheriting from AbstractAIComponent and add it to your GameObject
 
-`public class MyAIComponent : AbstractAIComponent {
+`
+public class MyAIComponent : AbstractAIComponent {
         // External References Here
         private void Start() {
             InvokeRepeating("ThinkAndAct", 0, 0.1f);
@@ -21,5 +22,6 @@ public class MyAIBrain : AbstractAIBrain {}
             if (option == null) return;
             option.ExecuteActions(this);
         }
-    }`
+    }
+`
 
