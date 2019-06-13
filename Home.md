@@ -21,6 +21,7 @@ The AI Brain allow you to create a graph to link into your AI Component.
 
 When your AI Brain script is created just use the Unity contextual menu to instantiate it
 ![](https://user-images.githubusercontent.com/19430411/59450258-1df5ab00-8e09-11e9-95f4-e3f31f3b4296.jpg)
+Double click on the new file and you will access to the xNode graph window
 
 ***
 
@@ -47,6 +48,11 @@ Moreover it allow you to retrieve the best choosen option using the ChooseOption
         
     }
 ```
+
+![Add the component to any GameObject (prefab or in scene) associated to this AI (an enemy for exemple).](https://user-images.githubusercontent.com/19430411/59450649-f5ba7c00-8e09-11e9-94aa-09080200b205.png)
+
+Finally, add your AI Brain to the Utility Ai Brain of your component
+![](https://user-images.githubusercontent.com/19430411/59450767-3fa36200-8e0a-11e9-88d4-30bc35ba0eb4.png)
 
 ***
 
