@@ -70,3 +70,6 @@ You can create action node to execute action based on your context, for this you
 ```
 
 ### More will follow on how to create custom nodes...
+
+### Thanks to
+* [Siccity xNode Framework](https://github.com/Siccity/xNode)
