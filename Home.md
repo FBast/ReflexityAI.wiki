@@ -30,10 +30,10 @@ The AI Component allow you to transfer contextual information to your Entry and 
 Moreover it allow you to retrieve the best choosen option using the ChooseOption() method and to execute the linked action with the ExecuteActions(this) method.
 
 ```
-    public class MyAIComponent : AbstractAIComponent {
+    public class CubeAIComponent : AbstractAIComponent {
         
         // Your custom references here
-        public Soldier soldier;
+        public CubeEntity CubeEntity;
         // End of custom references
 
         private void Start() {
@@ -62,7 +62,7 @@ You can create entry node to provide data to your utility AI, for this you can i
 ```
         protected override int ValueProvider(AbstractAIComponent context) {
             MyAIComponent myAiComponent= (MyAIComponent) context;
-            return myAiComponent.soldier.CurrentHp;
+            return myAiComponent.CubeEntity.CurrentHp;
         }
 ```
 
@@ -74,7 +74,7 @@ You can create action node to execute action based on your context, for this you
 ```
         public override void Execute(AbstractAIComponent context, AIData aiData) {
             MyAIComponent myAiComponent= (MyAIComponent) context;
-            myAiComponent.soldier.Heal();
+            myAiComponent.CubeEntity.Heal();
         }
 ```
 
