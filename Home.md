@@ -116,7 +116,7 @@ For more convenience, an array of curve is provided, use the gear wheel to acces
 ![](https://user-images.githubusercontent.com/19430411/59453474-4503ab00-8e10-11e9-845b-c664f00261d4.png)
 
 ### A Cube fight
-An example is provided with the xNodeUtilityAI framework, it is a minimalit AI but that should help you understand how it works.
+An example is provided with the xNodeUtilityAI framework, it is a minimalist AI but that should help you understand how it works.
 
 ![](https://user-images.githubusercontent.com/19430411/59453809-03273480-8e11-11e9-920c-67d410a90ca9.png)
 
