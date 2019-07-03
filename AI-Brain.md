@@ -1,4 +1,3 @@
-## AI Brain
 The AI Brain allow you to create a graph to link into your AI Component.
 
 ```
