@@ -1,7 +1,7 @@
 # Overview
 ### [Quick start](Quick-start)	 
 
- [A Cube Fight](Examples)	
+ [AI Brain](AI Brain)	
 
  [Features](Features)	
 
