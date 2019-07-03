@@ -13,12 +13,13 @@
 # Abstract Nodes
 [Simple Entry Node](Simple-Entry-Node)
 
-[Multi Entry Node](Multi-Entry-Node)
+[Collection Entry Node](Collection-Entry-Node)
 
 [Simple Action Node](Simple-Action-Node)
 
-# Utility Nodes
+# Main Nodes
 [Utility Function Node](Utility-Function-Node)
+[Option Node](Option-Node]
 
 # Rank Nodes
 
