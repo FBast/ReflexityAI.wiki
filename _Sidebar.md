@@ -3,6 +3,8 @@
 
 [Examples](Examples)
 
+[ThanksTo](ThanksTo)
+
 # Framework
 [AI Brain](AI-Brain)
 
@@ -21,6 +23,3 @@
 # Rank Nodes
 
 # Memory Nodes
-
-# Other	
-[ThanksTo](ThanksTo)
