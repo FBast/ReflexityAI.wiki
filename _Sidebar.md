@@ -20,7 +20,7 @@
 # Main Nodes
 [Utility Function Node](Utility-Function-Node)
 
-[Option Node](Option-Node]
+[Option Node](Option-Node)
 
 # Rank Nodes
 
