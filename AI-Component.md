@@ -1,4 +1,3 @@
-## AI Component
 The AI Component allow you to transfer contextual information to your Entry and Action nodes.
 Moreover it allow you to retrieve the best choosen option using the ChooseOption() method and to execute the linked action with the ExecuteActions(this) method.
 
