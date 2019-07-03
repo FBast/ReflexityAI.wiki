@@ -3,7 +3,7 @@
 
 [Examples](Examples)
 
-[Thanks To](Thanks To)
+[Thanks To](Thanks-To)
 
 # Framework
 [AI Brain](AI-Brain)
