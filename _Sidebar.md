@@ -18,10 +18,26 @@
 [Simple Action Node](Simple-Action-Node)
 
 # Main Nodes
-[Utility Function Node](Utility-Function-Node)
-
 [Option Node](Option-Node)
 
+[Utility Function Node](Utility-Function-Node)
+
+[Utility Inverter Node](Utility-Inverter-Node)
+
+[Value Filter Node](Value-Filter-Node)
+
 # Rank Nodes
+[Rank Flatten Node](Rank-Flatten-Node)
+
+[Rank And Node](Rank-And-Node)
+
+[Rank Not Node](Rank-Not-Node)
+
+[Rank Or Node](Rank-Or-Node)
 
 # Memory Nodes
+[Memory Access Node](Memory-Access-Node)
+
+[Memory Check Node](Memory-Check-Node)
+
+[Memory Clear Node](Memory-Clear-Node)
