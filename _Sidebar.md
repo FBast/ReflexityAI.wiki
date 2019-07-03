@@ -1,9 +1,8 @@
 # Overview
 ### [Quick start](Home)	 
-
+[Examples](Examples)
 # Nodes
-
-# Examples
+[AI Component](AI Component)
 
 # Other	
 [ThanksTo](ThanksTo)
