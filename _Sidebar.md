@@ -1,7 +1,7 @@
 # Overview
 ### [Quick start](Quick-start)	 
 
- [Examples](A Cube Fight)	
+ [A Cube Fight](Examples)	
 
  [Features](Features)	
 
