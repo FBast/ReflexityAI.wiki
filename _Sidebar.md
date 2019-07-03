@@ -1,7 +1,6 @@
 # Overview
-### [Quick start](Quick-start)	 
-[Home](Home)
-[Test](Test)
+### [Quick start](Home)	 
+
 # Nodes
 
 # Examples
