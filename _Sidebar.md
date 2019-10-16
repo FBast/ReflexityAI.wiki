@@ -13,13 +13,13 @@
 # Abstract Nodes
 [Simple Entry Node](Simple-Entry-Node)
 
-[Data Entry Node](Simple-Entry-Node)
+[Data Entry Node](Data-Entry-Node)
 
 [Collection Entry Node](Collection-Entry-Node)
 
 [Simple Action Node](Simple-Action-Node)
 
-[Data Action Node](Simple-Action-Node)
+[Data Action Node](Data-Action-Node)
 
 # Main Nodes
 [Option Node](Option-Node)
