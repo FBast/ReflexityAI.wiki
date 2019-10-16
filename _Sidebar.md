@@ -10,6 +10,8 @@
 
 [AI Component](AI-Component)
 
+[AI Debugger](AI-Debugger)
+
 # Abstract Nodes
 [Simple Entry Node](Simple-Entry-Node)
 
