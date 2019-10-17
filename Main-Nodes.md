@@ -25,3 +25,16 @@ Each curve has a reverse curve which can be use to invert the utility result.
 ![](https://user-images.githubusercontent.com/19430411/67012225-51b34b00-f0f1-11e9-9051-675d30cc4012.png)
 
 # Option Node
+
+The option node is the main node of a decision, it is connected to one or more utilities, have an utility merge parameter, a rank value (using multiplier and bonus), one or more linked actions and a collection index controller.
+
+![Screenshot_190](https://user-images.githubusercontent.com/19430411/67012558-e3bb5380-f0f1-11e9-8c4b-63f683366218.png)
+
+To get into the details :
+* The Utilities port connect the utility node and provide the final utility value of the considerations.
+* The Utility merge allow you to parameter how the merge should be done, using average value, min or max.
+* The Multiplier port allow you to sort the rank of the option and therefore to modify the final weight value, you can connect rank nodes or directly entry node to provide a multiplier. If this multiplier is equal to 0 then the option will be ignored.
+* The Bonus port allow you to increase or decrease the rank of the option, to promote or disadvantage the probability of an option.
+* The Action port allow you to connect which action will be triggered when this option will be selected.
+* The Collection port need to be connected to the Collection Entry Node in order to iterate on each of the entry. 
+* The Description field is used to debug the option in the AI Debugger
