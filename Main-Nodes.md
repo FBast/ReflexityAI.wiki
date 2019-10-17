@@ -1,6 +1,6 @@
 # Utility Node
 
-This node translate every values provided to the input into an utility value (an int between 0 and 1). 
+This node translate every values provided to the input into an utility value (a float between 0 and 1). 
 
 The **Min X** and **Max X** inputs gives the minimum and maximum values ​​of x, **X** input is the more important data which is calculate into an utility value using the function curve and provided by the **Utility Y** output.
 
