@@ -6,4 +6,4 @@ An example is provided with the xNodeUtilityAI framework, it is a minimalist AI 
 
 Launch the CubeAI scene to access it.
 
-![](https://user-images.githubusercontent.com/19430411/59453750-d70bb380-8e10-11e9-8167-181140780d77.png)
+![](https://user-images.githubusercontent.com/19430411/67011727-70fda880-f0f0-11e9-8c80-9bbddf51bb6b.png)
