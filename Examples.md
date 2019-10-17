@@ -1,6 +1,6 @@
 # A Cube Fight
 
-An example is provided with the xNodeUtilityAI framework, it is a minimalist AI but that should help you understand how it works.
+An example is provided with the xNodeUtilityAI framework, it is a minimalist AI but that should help you understand the basics.
 
 ![](https://user-images.githubusercontent.com/19430411/59453809-03273480-8e11-11e9-920c-67d410a90ca9.png)
 
