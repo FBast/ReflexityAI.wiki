@@ -10,7 +10,7 @@ Of course you can use fixed values using the **Min X**, **Max X**, or **X** inpu
 
 You can also choose the function curve to use in order to obtain the utility value you want, for that you only have to click on the function curve image.
 
-![](https://user-images.githubusercontent.com/19430411/59453265-d32b6180-8e0f-11e9-8322-7a9cad193be2.png)
+![](https://user-images.githubusercontent.com/19430411/67013408-5aa51c00-f0f3-11e9-8f19-7440690b69bc.png)
 
 And click on the desired curve.
 
