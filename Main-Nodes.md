@@ -14,10 +14,14 @@ You can also choose the function curve to use in order to obtain the utility val
 
 And click on the desired curve.
 
-![](https://user-images.githubusercontent.com/19430411/59453356-0110a600-8e10-11e9-9c36-08217939ec09.png)
+![](https://user-images.githubusercontent.com/19430411/67012018-f1240e00-f0f0-11e9-8bc6-0a675e3f2625.png)
 
 For more convenience, an array of curve is provided, use the gear wheel to access it.
 
-![](https://user-images.githubusercontent.com/19430411/59453474-4503ab00-8e10-11e9-845b-c664f00261d4.png)
+![](https://user-images.githubusercontent.com/19430411/67012074-0c8f1900-f0f1-11e9-9af2-816951b6a605.png)
+
+Each curve has a reverse curve which can be use to invert the utility result.
+
+![](https://user-images.githubusercontent.com/19430411/67012225-51b34b00-f0f1-11e9-9051-675d30cc4012.png)
 
 # Option Node
