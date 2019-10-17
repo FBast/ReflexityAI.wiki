@@ -23,7 +23,11 @@ Connect the **Value** output to one of the **X** input of an utility function no
 
 # Data Entry Node
 
+Coming soon...
+
 # Collection Entry Node
+
+Coming soon...
 
 # Simple Action Node
 
@@ -49,3 +53,5 @@ Connect the **Linked Option** output to the **Actions** input of an option node,
 ![](https://user-images.githubusercontent.com/19430411/59451873-c9ecc580-8e0c-11e9-9d70-a4a9ce56ef8d.png)
 
 # Data Action Node
+
+Coming soon...
