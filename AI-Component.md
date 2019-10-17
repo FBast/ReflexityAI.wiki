@@ -30,3 +30,5 @@ Using the toggle "Always pick the best choice" remove the randomness of the opti
 Finally, add your AI Brain to the Utility Ai Brain of your Ai Component.
 
 ![](https://user-images.githubusercontent.com/19430411/67008632-3729a380-f0ea-11e9-89ce-02bd1422b546.png)
+
+As you can see, the graph reference is contained in a List of AIBrain, allowing you to use parallel brains for parallel tasks (like using the turret of a tank and driving the same tank in 2 separate brain)
