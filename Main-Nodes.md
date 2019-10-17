@@ -36,5 +36,5 @@ To get into the details :
 * The Multiplier port allow you to sort the rank of the option and therefore to modify the final weight value, you can connect rank nodes or directly entry node to provide a multiplier. If this multiplier is equal to 0 then the option will be ignored.
 * The Bonus port allow you to increase or decrease the rank of the option, to promote or disadvantage the probability of an option.
 * The Action port allow you to connect which action will be triggered when this option will be selected.
-* The Collection port need to be connected to the Collection Entry Node in order to iterate on each of the entry. 
+* The Collection port need to be connected to the Collection Entry Node (if existing) in order to iterate on each of the entry.
 * The Description field is used to debug the option in the AI Debugger
