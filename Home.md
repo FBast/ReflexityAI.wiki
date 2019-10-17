@@ -9,8 +9,9 @@ Source : http://intrinsicalgorithm.com/IAonAI/2012/11/ai-architectures-a-culinar
 # How to start using xNodeUtilityAI
 
 - Firstly, download the last release and import it into your Unity Project.
-- Create a script **MyAIBrain** inheriting from AbstractAIBrain.
 - Create a script **MyAIComponent** inheriting from **AbstractAIComponent** and add it to your GameObject.
-- Create scripts inheriting from **SimpleActionNode**, **SimpleEntryNode** or **CollectionEntryNode**.
-- Create a **MyAIBrain** using Unity ScriptableObject contextual menu.
-- Add your custom nodes on the Node graph with **UtilityFunctionNode** and **OptionNode**.
+- Create scripts inheriting from **SimpleEntryNode**, **DataEntryNode** or **CollectionEntryNode** as data entries.
+- Create scripts inheriting from **SimpleActionNode** or **DataActionNode** as actions.
+- Create a **UtilityAIBrain** using Unity contextual menu in your Project view.
+- Add your custom nodes on the Node graph with an **UtilityNode** and an **OptionNode**
+- Play unity and click on the AI in the scene using the Tool > AI Debugger to observe the brain activity.
