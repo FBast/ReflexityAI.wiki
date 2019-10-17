@@ -1,21 +1,16 @@
 The AI Component allow you to transfer contextual information to your Entry and Action nodes.
-Moreover it allow you to retrieve the best choosen option using the ChooseOption() method and to execute the linked action with the ExecuteActions(this) method.
+Moreover it allow you to parameter your AI using the inspector.
+
+To create your own AIComponent you have to inherit from AbstractAIComponent
 
 ```
     public class CubeAIComponent : AbstractAIComponent {
         
-        // Your custom references here
+        // External References
         public CubeEntity CubeEntity;
-        // End of custom references
 
-        private void Start() {
-            InvokeRepeating("ThinkAndAct", 0, 0.1f);
-        }
-
-        private void ThinkAndAct() {
-            AIOption option = ChooseOption();
-            if (option == null) return;
-            option.ExecuteActions(this);
+        private void Awake() {
+            CubeEntity = GetComponent<CubeEntity>();
         }
         
     }
