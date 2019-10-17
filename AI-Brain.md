@@ -1,11 +1,6 @@
 The AI Brain allow you to create a graph to link into your AI Component.
 
-```
-    [Serializable, CreateAssetMenu(fileName = "CubeAIBrain", menuName = "AI/CubeAIBrain")]
-    public class CubeAIBrain : AbstractAIBrain {}
-```
+Just use the Unity contextual menu to instantiate it.
 
-When your AI Brain script is created just use the Unity contextual menu to instantiate it.
-
-![](https://user-images.githubusercontent.com/19430411/59450258-1df5ab00-8e09-11e9-95f4-e3f31f3b4296.jpg)
+![](https://user-images.githubusercontent.com/19430411/67008254-6986d100-f0e9-11e9-8f37-04a48aaaa38e.png)
 Double click on the new file and you will access to the xNode graph window.
