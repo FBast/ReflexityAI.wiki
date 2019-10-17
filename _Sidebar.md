@@ -26,13 +26,11 @@
 # Main Nodes
 [Option Node](Option-Node)
 
-[Utility Function Node](Utility-Function-Node)
+[Utility Node](Utility-Function-Node)
 
-[Utility Inverter Node](Utility-Inverter-Node)
+# Optional Nodes
+[Entry Filter Node](Value-Filter-Node)
 
-[Value Filter Node](Value-Filter-Node)
-
-# Rank Nodes
 [Rank Flatten Node](Rank-Flatten-Node)
 
 [Rank And Node](Rank-And-Node)
