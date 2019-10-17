@@ -17,8 +17,16 @@ To create your own AIComponent you have to inherit from AbstractAIComponent
 ```
 Add the component to any GameObject (prefab or in scene) associated to this AI (an enemy for exemple).
 
-![](https://user-images.githubusercontent.com/19430411/59450649-f5ba7c00-8e09-11e9-94aa-09080200b205.png)
+![](https://user-images.githubusercontent.com/19430411/67008575-14978a80-f0ea-11e9-83fe-287bcef7df25.png)
+
+You can customize the time in second between refresh of the AI brain, the shorter is the most resource intensive.
+
+![](https://user-images.githubusercontent.com/19430411/67008747-8243b680-f0ea-11e9-80e0-e4c7c6c21288.png)
+
+Using the toggle "Always pick the best choice" remove the randomness of the option and can lead to a more predictive AI but easier to design.
+
+![](https://user-images.githubusercontent.com/19430411/67008992-f4b49680-f0ea-11e9-947a-91f90d0adc3b.png)
 
 Finally, add your AI Brain to the Utility Ai Brain of your Ai Component.
 
-![](https://user-images.githubusercontent.com/19430411/59450767-3fa36200-8e0a-11e9-88d4-30bc35ba0eb4.png)
+![](https://user-images.githubusercontent.com/19430411/67008632-3729a380-f0ea-11e9-89ce-02bd1422b546.png)
