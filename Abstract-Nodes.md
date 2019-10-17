@@ -1,0 +1,26 @@
+# Simple Entry Node
+
+You can create entry node to provide data to your utility AI, for this you can inherit from SimpleEntryNode and override the ValueProvider method :
+
+```
+    public class CurrentHpCountNode : SimpleEntryNode {
+
+        protected override int ValueProvider(AbstractAIComponent context) {
+            CubeAIComponent cubeAiComponent = (CubeAIComponent) context;
+            return cubeAiComponent.CubeEntity.CurrentHp;
+        }
+        
+    }
+```
+
+When your SimpleEntryNode script is created you can instantiate the node using the xNode contextual menu in the graph of you AI Brain.
+
+![](https://user-images.githubusercontent.com/19430411/59451317-775ed980-8e0b-11e9-90e9-4298baa21078.png)
+
+Connect the **Value** output to one of the **X** input of an utility function node.
+
+![](https://user-images.githubusercontent.com/19430411/59451084-eee03900-8e0a-11e9-8b6e-d0d46243fa5c.png)
+
+# Data Entry Node
+
+# Collection Entry Node
