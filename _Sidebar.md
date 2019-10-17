@@ -12,36 +12,12 @@
 
 [AI Debugger](AI-Debugger)
 
-# Abstract Nodes
-[Simple Entry Node](Simple-Entry-Node)
+# Nodes
 
-[Data Entry Node](Data-Entry-Node)
+[Main Nodes](Main-Nodes)
 
-[Collection Entry Node](Collection-Entry-Node)
+[Abstract Nodes](Abstract-Nodes)
 
-[Simple Action Node](Simple-Action-Node)
+[Optional Nodes](Optional-Nodes)
 
-[Data Action Node](Data-Action-Node)
-
-# Main Nodes
-[Option Node](Option-Node)
-
-[Utility Node](Utility-Function-Node)
-
-# Optional Nodes
-[Entry Filter Node](Value-Filter-Node)
-
-[Rank Flatten Node](Rank-Flatten-Node)
-
-[Rank And Node](Rank-And-Node)
-
-[Rank Not Node](Rank-Not-Node)
-
-[Rank Or Node](Rank-Or-Node)
-
-# Memory Nodes
-[Memory Access Node](Memory-Access-Node)
-
-[Memory Check Node](Memory-Check-Node)
-
-[Memory Clear Node](Memory-Clear-Node)
+[Memory Nodes](Memory-Nodes)
