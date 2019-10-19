@@ -21,3 +21,9 @@
 [Optional Nodes](Optional-Nodes)
 
 [Memory Nodes](Memory-Nodes)
+
+# Patterns
+
+[Option Validation](Option-Validation)
+
+[Execution History](Execution-History)
