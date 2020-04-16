@@ -1,4 +1,4 @@
-The AI Component allow you to transfer contextual information to your Entry and Action nodes.
+The AI Component allow you to transfer contextual information to your Data and Action nodes.
 Moreover it allow you to parameter your AI using the inspector.
 
 To create your own AIComponent you have to inherit from AbstractAIComponent
