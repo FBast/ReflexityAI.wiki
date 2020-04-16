@@ -1,5 +1,5 @@
 # Overview
-### [Quick start](Home)	 
+### [Quick start](Home)
 
 [Examples](Examples)
 
@@ -16,14 +16,12 @@
 
 [Main Nodes](Main-Nodes)
 
-[Abstract Nodes](Abstract-Nodes)
+[Data Nodes](Data-Nodes)
 
-[Optional Nodes](Optional-Nodes)
+[Action Nodes](Action-Nodes)
+
+[Middle Nodes](Middle-Nodes)
 
 [Memory Nodes](Memory-Nodes)
 
-# Patterns
-
-[Option Validation](Option-Validation)
-
-[Execution History](Execution-History)
+[Pattern Nodes](Pattern-Nodes)
