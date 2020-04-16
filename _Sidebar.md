@@ -5,6 +5,8 @@
 
 [Thanks To](Thanks-To)
 
+[Patterns](Patterns)
+
 # Framework
 [AI Brain](AI-Brain)
 
