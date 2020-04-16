@@ -38,3 +38,11 @@ To get into the details :
 * The Action port allow you to connect which action will be triggered when this option will be selected.
 * The Collection port need to be connected to the Collection Entry Node (if existing) in order to iterate on each of the entries.
 * The Description field is used to debug the option in the AI Debugger.
+
+# Converter Node
+
+The converter node allow you to convert bool value to int value
+
+![](https://user-images.githubusercontent.com/19430411/79466068-5e5f2000-7ffc-11ea-9028-a0e6d6310b15.png)
+
+This node is mainly used to convert value into bonus or multiplier.
