@@ -1,6 +1,6 @@
 # Unity based Framework
 
-This framework only work with Unity and is currently tested on the last 2019 version.
+This framework only work with Unity and is currently tested on the 2019.3 version.
 
 # When to use an Utility AI ?
 
@@ -14,8 +14,6 @@ Source : http://intrinsicalgorithm.com/IAonAI/2012/11/ai-architectures-a-culinar
 
 - Firstly, download the last release and import it into your Unity Project.
 - Create a script **MyAIComponent** inheriting from **AbstractAIComponent** and add it to your GameObject.
-- Create scripts inheriting from **SimpleEntryNode**, **DataEntryNode** or **CollectionEntryNode** as data entries.
-- Create scripts inheriting from **SimpleActionNode** or **DataActionNode** as actions.
-- Create a **UtilityAIBrain** using Unity contextual menu in your Project view.
-- Add your custom nodes on the Node graph with an **UtilityNode** and an **OptionNode**
+- Create an **AIBrainGraph** using Unity contextual menu in your Project view.
+- Add **DataNode** and **ActionNode* on the graph with an **UtilityNode** and an **OptionNode**
 - Play unity and click on the AI in the scene using the Tool > AI Debugger to observe the brain activity.
