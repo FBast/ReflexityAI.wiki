@@ -1,4 +1,4 @@
-### The framework is about to be update to the new version with reflexivity, the document will be updated in consequence.
+### The documentation is currently being modified to correspond to the new version of the framework
 
 # Unity based Framework
 
