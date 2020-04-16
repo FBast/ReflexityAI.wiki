@@ -1,3 +1,5 @@
+### The framework is about to be update to the new version with reflexivity, the document will be updated in consequence.
+
 # Unity based Framework
 
 This framework only work with Unity and is currently tested on the 2019.3 version.
