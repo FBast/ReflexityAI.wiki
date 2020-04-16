@@ -17,5 +17,5 @@ Source : http://intrinsicalgorithm.com/IAonAI/2012/11/ai-architectures-a-culinar
 - Firstly, download the last release and import it into your Unity Project.
 - Create a script **MyAIComponent** inheriting from **AbstractAIComponent** and add it to your GameObject.
 - Create an **AIBrainGraph** using Unity contextual menu in your Project view.
-- Add **DataNode** and **ActionNode** on the graph with an **UtilityNode** and an **OptionNode**
+- Add **ReaderNode**, **DataNode** and **ActionNode** on the graph with an **UtilityNode** and an **OptionNode**
 - Play unity and click on the AI in the scene using the Tool > AI Debugger to observe the brain activity.
