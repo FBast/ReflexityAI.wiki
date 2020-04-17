@@ -8,8 +8,6 @@ If the selected method have parameters then the node add input ports to provide 
 
 ![](https://user-images.githubusercontent.com/19430411/79571342-56b28080-80bb-11ea-8d03-edaf751480b1.png)
 
-Coming soon...
-
 # Action Setter
 
 Coming soon...
