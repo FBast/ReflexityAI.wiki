@@ -21,7 +21,7 @@ Add the component to any GameObject (prefab or in scene) associated to this AI (
 
 You can customize the time in second between refresh of the AI brain, the shorter is the most resource intensive.
 
-![](https://user-images.githubusercontent.com/19430411/67008747-8243b680-f0ea-11e9-80e0-e4c7c6c21288.png)
+![](https://user-images.githubusercontent.com/19430411/79565981-0c78d180-80b2-11ea-8d64-8505b744bfb6.png)
 
 Using the toggle "Always pick the best choice" remove the randomness of the option and can lead to a more predictive AI but easier to design.
 
