@@ -1,5 +1,3 @@
-### The documentation is currently being modified to correspond to the new version of the framework
-
 # Unity based Framework
 
 This framework only work with Unity and is currently tested on the 2019.3 version.
