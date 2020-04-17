@@ -1,4 +1,4 @@
-The AI Brain allow you to create a graph to link into your AI Component.
+The AI Brain allow you to create a graph used by your AI Component.
 
 Just use the Unity contextual menu to instantiate it.
 
