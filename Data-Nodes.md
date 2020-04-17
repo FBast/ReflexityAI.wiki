@@ -1,5 +1,9 @@
 # Data Reader
 
+The Data reader use reflection to fetch all fields and properties from your AI Component.
+
+![](https://user-images.githubusercontent.com/19430411/79568230-c58cdb00-80b5-11ea-9a46-5f4b5ec8ae9b.png)
+
 ```
     public class CubeAIComponent : AbstractAIComponent {
         
@@ -14,8 +18,6 @@
 
     }
 ```
-
-![](https://user-images.githubusercontent.com/19430411/79568230-c58cdb00-80b5-11ea-9a46-5f4b5ec8ae9b.png)
 
 # Data Selector
 
