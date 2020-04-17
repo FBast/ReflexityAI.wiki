@@ -1,5 +1,7 @@
 In order to use the framework correctly it is important to know the different patterns.
 
+Each  pattern  is designed to  be  as  simple  as  possible while still capturing the concept that it is represents.
+
 # Opt Out
 
 The opt out pattern allow the AI Designer to remove an option from the decision pool if **ONE** of the condition is false, this is done by assigning a 0 to the Multiplier input of an option.
