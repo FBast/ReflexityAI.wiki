@@ -1,5 +1,20 @@
 # Data Reader
 
+```
+    public class CubeAIComponent : AbstractAIComponent {
+        
+        // External References
+        [HideInInspector] public CubeEntity CubeEntity;
+        public List<CubeEntity> OthersCubeEntities => GameManager.CubeEntities
+            .Where(entity => entity != CubeEntity).ToList();
+        
+        private void Awake() {
+            CubeEntity = GetComponent<CubeEntity>();
+        }
+
+    }
+```
+
 ![](https://user-images.githubusercontent.com/19430411/79568230-c58cdb00-80b5-11ea-9a46-5f4b5ec8ae9b.png)
 
 # Data Selector
