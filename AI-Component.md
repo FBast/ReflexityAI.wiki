@@ -7,12 +7,14 @@ To create your own AIComponent you have to inherit from AbstractAIComponent
     public class CubeAIComponent : AbstractAIComponent {
         
         // External References
-        public CubeEntity CubeEntity;
-
+        [HideInInspector] public CubeEntity CubeEntity;
+        public List<CubeEntity> OthersCubeEntities => GameManager.CubeEntities
+            .Where(entity => entity != CubeEntity).ToList();
+        
         private void Awake() {
             CubeEntity = GetComponent<CubeEntity>();
         }
-        
+
     }
 ```
 Add the component to any GameObject (prefab or in scene) associated to this AI (an enemy for exemple).
