@@ -1,7 +1,3 @@
-# Data Iterator
-
-![](https://user-images.githubusercontent.com/19430411/79568188-b0b04780-80b5-11ea-9098-bd1b145ce753.png)
-
 # Data Reader
 
 ![](https://user-images.githubusercontent.com/19430411/79568230-c58cdb00-80b5-11ea-9a46-5f4b5ec8ae9b.png)
@@ -9,3 +5,7 @@
 # Data Selector
 
 ![](https://user-images.githubusercontent.com/19430411/79568344-f5d47980-80b5-11ea-8123-86b858fdfb67.png)
+
+# Data Iterator
+
+![](https://user-images.githubusercontent.com/19430411/79568188-b0b04780-80b5-11ea-9098-bd1b145ce753.png)
