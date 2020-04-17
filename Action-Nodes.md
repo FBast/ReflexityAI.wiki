@@ -6,8 +6,6 @@ Action launcher allow you to launch a method when the associated option is selec
 
 If the selected method have parameters then the node add input ports to provide the corresponding data.
 
-![](https://user-images.githubusercontent.com/19430411/79571342-56b28080-80bb-11ea-8d03-edaf751480b1.png)
-
 # Action Setter
 
 Coming soon...
