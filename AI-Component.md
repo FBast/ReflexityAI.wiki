@@ -21,4 +21,4 @@ Add the component to any GameObject (prefab or in scene) associated to this AI (
 
 * Utility AI Brain : Here you can add one or more ai brain graph which will be used by the component.
 * Time Between Refresh : You can customize the time in second between refresh of the AI brain, the shorter is the most resource intensive.
-* Options Resolution : This dropdown allow you to choose between robotic (predictive resolution with always best option picked) or human (randomized pick between best options).
+* Options Resolution : This dropdown allow you to choose between robotic (predictive resolution with always best option picked) or human (randomized pick from best options).
