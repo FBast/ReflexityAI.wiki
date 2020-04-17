@@ -8,9 +8,9 @@
 [Thanks To](Thanks-To)
 
 # Framework
-[AI Brain](AI-Brain)
-
 [AI Component](AI-Component)
+
+[AI Brain](AI-Brain)
 
 [AI Debugger](AI-Debugger)
 
