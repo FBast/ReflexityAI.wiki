@@ -10,3 +10,6 @@ Rename the file at your convenience and select it.
 
 ![](https://user-images.githubusercontent.com/19430411/79564272-9f177180-80ae-11ea-8372-a943c00a6628.png)
 
+The raw data display all the node currently in the graph, you don't need to change this.
+
+Select the corresponding AI Component using the Context type dropdown, this is mainly used by Data Reader Nodes.
