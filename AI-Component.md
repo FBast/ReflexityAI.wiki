@@ -17,6 +17,7 @@ To create your own AIComponent you have to inherit from AbstractAIComponent
 
     }
 ```
+
 Add the component to any GameObject (prefab or in scene) associated to this AI (an enemy for exemple).
 
 ![Screenshot_317](https://user-images.githubusercontent.com/19430411/79565981-0c78d180-80b2-11ea-8d64-8505b744bfb6.png)
