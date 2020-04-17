@@ -4,7 +4,7 @@
 
 # Or
 
-![](https://user-images.githubusercontent.com/19430411/79573871-92e7e000-80bf-11ea-87b5-9ee5308106eb.png)
+![](https://user-images.githubusercontent.com/19430411/79573872-93807680-80bf-11ea-8491-bfd6defec169.png)
 
 # Not
 
@@ -12,7 +12,7 @@ Coming soon...
 
 # Is Equal
 
-Coming soon...
+![](https://user-images.githubusercontent.com/19430411/79573871-92e7e000-80bf-11ea-87b5-9ee5308106eb.png)
 
 # Is Null
 
