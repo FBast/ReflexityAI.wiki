@@ -4,11 +4,11 @@
 
 # Or
 
-![](https://user-images.githubusercontent.com/19430411/79573877-954a3a00-80bf-11ea-8e99-a10284b88a1b.png)
+![](https://user-images.githubusercontent.com/19430411/79573880-95e2d080-80bf-11ea-9493-0b2607725ae8.png)
 
 # Not
 
-Coming soon...
+![](https://user-images.githubusercontent.com/19430411/79573877-954a3a00-80bf-11ea-8e99-a10284b88a1b.png)
 
 # Is Equal
 
