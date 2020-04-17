@@ -6,7 +6,7 @@ Just use the Unity contextual menu to instantiate it.
 
 ![](https://user-images.githubusercontent.com/19430411/79564250-9161ec00-80ae-11ea-8329-02c4895ba334.png)
 
-Rename the asset file at your conveniance and select it.
+Rename the file at your convenience and select it.
 
 ![](https://user-images.githubusercontent.com/19430411/79564272-9f177180-80ae-11ea-8372-a943c00a6628.png)
 
