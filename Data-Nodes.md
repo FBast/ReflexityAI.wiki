@@ -27,6 +27,6 @@ The Data Selector can be used to select sub data into fields or properties selec
 
 # Data Iterator
 
-The Data Iterator can be used to iterate other data list. It must be connected to an option node using the Linked Option port. Each element thus creates a new option.
+The Data Iterator can be used to iterate other data list. It must be connected to an option node using the Linked Option port. Each element thus creates a new option and the corresponding data can be used like a selector output.
 
 ![](https://user-images.githubusercontent.com/19430411/79568188-b0b04780-80b5-11ea-9098-bd1b145ce753.png)
