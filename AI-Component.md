@@ -25,9 +25,9 @@ Add the component to any GameObject (prefab or in scene) associated to this AI (
 * On Enable Queuing : If you check this the AI will be processed OnEnable.
 * Queuing Loop : If you check this the AI will be automatically processed in a loop.
 * Option Resolution : This dropdown allow you to select between robotic and human.
-* * Robotic : The AI will always take the best option or the first one (if all equals).
-* * Human : The AI will randomize between the best options.
+  * Robotic : The AI will always take the best option or the first one (if all equals).
+  * Human : The AI will randomize between the best options.
 * Multi Brain Interaction : This dropdown allow you to select which option will be choose between brains.
-* * Cooperative : Each best option per brain are executed.
-* * Competitive : The best option for all brain is executed.
+  * Cooperative : Each best option per brain are executed.
+  * Competitive : The best option for all brain is executed.
 * Local AI Brains : All AI Brains are copied inside this list, you can access the local copy in runtime to display the ports values but all copy are destroyed when the application quit.
