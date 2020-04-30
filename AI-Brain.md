@@ -11,7 +11,7 @@ Just use the Unity contextual menu to instantiate it.
 
 ![](https://user-images.githubusercontent.com/19430411/80706244-443b3c80-8ae8-11ea-96a8-eff0bf9d8502.png)
 
-![](https://user-images.githubusercontent.com/19430411/79564250-9161ec00-80ae-11ea-8329-02c4895ba334.png)
+![](https://user-images.githubusercontent.com/19430411/80706278-57e6a300-8ae8-11ea-9419-eab8bb4e62e0.png)
 
 Rename the file at your convenience and select it.
 
