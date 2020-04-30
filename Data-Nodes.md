@@ -1,6 +1,6 @@
 # Data Reader
 
-The Data Reader use reflection to fetch all fields and properties from your AI Component.
+The Data Reader use reflection to fetch all fields and properties from your AI component.
 
 ```
     public class CubeAI : ReflexityAI {
