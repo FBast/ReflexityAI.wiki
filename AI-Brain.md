@@ -1,5 +1,12 @@
 The AI Brain allow you to create a graph used by your AI Component.
 
+To create your own AI Brain you have to inherit from AIBrainGraph providing the AI Component name
+
+```cs
+    [CreateAssetMenu(fileName = "CubeGraph", menuName = "ReflexityAI/CubeGraph")]
+    public class CubeGraph : AIBrainGraph<CubeAI> { }
+```
+
 Just use the Unity contextual menu to instantiate it.
 
 ![](https://user-images.githubusercontent.com/19430411/79463235-d9bed280-7ff8-11ea-8f97-326b2a760a8f.png)
