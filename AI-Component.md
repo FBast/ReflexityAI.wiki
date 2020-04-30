@@ -1,15 +1,14 @@
 The AI Component allow you to transfer contextual information to brain graph Nodes.
 Moreover it allow you to parameter your AI using the inspector.
 
-To create your own AIComponent you have to inherit from AbstractAIComponent
+To create your own AIComponent you have to inherit from ReflexityAI
 
 ```cs
-    public class CubeAIComponent : AbstractAIComponent {
+    public class CubeAI : ReflexityAI {
         
         // External References
         [HideInInspector] public CubeEntity CubeEntity;
-        public List<CubeEntity> OthersCubeEntities => GameManager.CubeEntities
-            .Where(entity => entity != CubeEntity).ToList();
+        public List<CubeEntity> OthersCubeEntities => GameManager.CubeEntities;
         
         private void Awake() {
             CubeEntity = GetComponent<CubeEntity>();
