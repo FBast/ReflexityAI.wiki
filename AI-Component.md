@@ -3,7 +3,7 @@ Moreover it allow you to parameter your AI using the inspector.
 
 To create your own AIComponent you have to inherit from AbstractAIComponent
 
-```
+```cs
     public class CubeAIComponent : AbstractAIComponent {
         
         // External References
