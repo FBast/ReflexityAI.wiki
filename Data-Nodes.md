@@ -3,12 +3,11 @@
 The Data Reader use reflection to fetch all fields and properties from your AI Component.
 
 ```
-    public class CubeAIComponent : AbstractAIComponent {
+    public class CubeAI : ReflexityAI {
         
         // External References
         [HideInInspector] public CubeEntity CubeEntity;
-        public List<CubeEntity> OthersCubeEntities => GameManager.CubeEntities
-            .Where(entity => entity != CubeEntity).ToList();
+        public List<CubeEntity> OthersCubeEntities => GameManager.CubeEntities;
         
         private void Awake() {
             CubeEntity = GetComponent<CubeEntity>();
