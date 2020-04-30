@@ -21,6 +21,13 @@ Add the component to any GameObject (prefab or in scene) associated to this AI (
 
 ![](https://user-images.githubusercontent.com/19430411/80706580-d2172780-8ae8-11ea-9aab-f386b2c7bdff.png)
 
-* Utility AI Brain : Here you can add one or more ai brain graph which will be used by the component.
-* Time Between Refresh : You can customize the time in second between refresh of the AI brain, the shorter is the most resource intensive.
-* Options Resolution : This dropdown allow you to choose between robotic (predictive resolution with always best option picked) or human (randomized pick from best options).
+* AI Brain : Here you can add one or more ai brain graph which will be used by the component.
+* On Enable Queuing : If you check this the AI will be processed OnEnable.
+* Queuing Loop : If you check this the AI will be automatically processed in a loop.
+* Option Resolution : This dropdown allow you to select between robotic and human.
+* * Robotic : The AI will always take the best option or the first one (if all equals).
+* * Human : The AI will randomize between the best options.
+* Multi Brain Interaction : This dropdown allow you to select which option will be choose between brains.
+* * Cooperative : Each best option per brain are executed.
+* * Competitive : The best option for all brain is executed.
+* Local AI Brains : All AI Brains are copied inside this list, you can access the local copy in runtime to display the ports values but all copy are destroyed when the application quit.
