@@ -13,10 +13,7 @@ Just use the Unity contextual menu to instantiate it.
 
 ![](https://user-images.githubusercontent.com/19430411/80706278-57e6a300-8ae8-11ea-9419-eab8bb4e62e0.png)
 
-Rename the file at your convenience and select it.
+Now double click on your file and start creating your brain graph using the right click xNode contextual menu.
 
-![](https://user-images.githubusercontent.com/19430411/79564272-9f177180-80ae-11ea-8372-a943c00a6628.png)
+![](https://user-images.githubusercontent.com/19430411/80706342-73ea4480-8ae8-11ea-8eec-25a52264edab.png)
 
-The raw data display all the node currently in the graph, you don't need to change this.
-
-Select the corresponding AI Component using the Context type dropdown, this is mainly used by Data Reader Nodes.
