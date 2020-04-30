@@ -1,6 +1,6 @@
 The AI Brain allow you to create a graph used by your AI Component.
 
-To create your own AI Brain you have to inherit from AIBrainGraph providing the AI Component name
+To create your own AI Brain you have to inherit from AIBrainGraph providing your AI component name
 
 ```cs
     [CreateAssetMenu(fileName = "CubeGraph", menuName = "ReflexityAI/CubeGraph")]
