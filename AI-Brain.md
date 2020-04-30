@@ -9,7 +9,7 @@ To create your own AI Brain you have to inherit from AIBrainGraph providing your
 
 Just use the Unity contextual menu to instantiate it.
 
-![](https://user-images.githubusercontent.com/19430411/79463235-d9bed280-7ff8-11ea-8f97-326b2a760a8f.png)
+![](https://user-images.githubusercontent.com/19430411/80706244-443b3c80-8ae8-11ea-96a8-eff0bf9d8502.png)
 
 ![](https://user-images.githubusercontent.com/19430411/79564250-9161ec00-80ae-11ea-8329-02c4895ba334.png)
 
