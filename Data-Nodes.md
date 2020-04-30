@@ -2,7 +2,7 @@
 
 The Data Reader use reflection to fetch all fields and properties from your AI component.
 
-```
+```cs
     public class CubeAI : ReflexityAI {
         
         // External References
