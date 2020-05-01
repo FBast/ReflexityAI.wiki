@@ -13,8 +13,9 @@ Source : http://intrinsicalgorithm.com/IAonAI/2012/11/ai-architectures-a-culinar
 # How to start using xNodeUtilityAI
 
 - Firstly, download the last release and import it into your Unity Project.
-- Create a script **MyAIComponent** inheriting from **AbstractAIComponent** and add it to your GameObject.
-- Create an **AIBrainGraph** using Unity contextual menu in your Project view.
+- Create a script **AIComponent** inheriting from **ReflexityAI** and add it to your GameObject.
+- Create a script **AIBrain** inheriting from **BrainGraph** and add it to your GameObject.
+- Create an **AIBrain** using Unity contextual menu in your Project view.
 - Add a **DataReaderNode** to fetch fields and properties from your MyAIComponent.
 - Add one or multiple **DataSelectorNode** to select the data from the **DataReaderNode**.
 - Add an **UtilityNode** to evuluate the **DataSelectorNode** outputs.
