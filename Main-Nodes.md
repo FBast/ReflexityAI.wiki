@@ -24,6 +24,10 @@ Each curve has a reverse curve which can be use to invert the utility result.
 
 ![](https://user-images.githubusercontent.com/19430411/67012225-51b34b00-f0f1-11e9-9051-675d30cc4012.png)
 
+The Max Rank and Min Rank fields scale the output (e.g. an utility of 0.1, a min rank of 0 and a max rank of 10 will output a value of 1), you can setup different values for different utility to improve the considerations meaning.
+
+![](https://user-images.githubusercontent.com/19430411/80953207-5c1e0380-8dfb-11ea-8fa7-925e495014cb.png)
+
 # Option Node
 
 The option node is the main node of a decision, it is connected to one or more utilities, have an utility merge parameter, a rank value (using multiplier and bonus), one or more linked actions and a collection index controller.
