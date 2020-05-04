@@ -28,7 +28,7 @@ Each curve has a reverse curve which can be use to invert the utility result.
 
 The option node is the main node of a decision, it is connected to one or more utilities, have an utility merge parameter, a rank value (using multiplier and bonus), one or more linked actions and a collection index controller.
 
-![](https://user-images.githubusercontent.com/19430411/79465514-b9dcde00-7ffb-11ea-9c9e-742a0f349f8f.png)
+![](https://user-images.githubusercontent.com/19430411/80952393-e36a7780-8df9-11ea-968f-ba7fb4599303.png)
 
 To get into the details :
 * The Utilities port connect the utility node and provide the final utility value of the considerations.
