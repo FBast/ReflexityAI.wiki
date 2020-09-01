@@ -12,7 +12,7 @@ Source : http://intrinsicalgorithm.com/IAonAI/2012/11/ai-architectures-a-culinar
 
 # How to start using xNodeUtilityAI
 
-- Firstly, clone the master branch if you want to check the framework exemple
+- Firstly, clone the master branch if you want to check the framework example
 - Then copy the ReflexityAI/Assets/Plugins folder in your project to start using it
 - Create a script **MyAI** inheriting from **ReflexityAI** and add it to your GameObject.
 - Create a script **MyBrain** inheriting from **AIBrainGraph<MyAI>** and add it to your GameObject.
