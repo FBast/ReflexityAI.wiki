@@ -14,8 +14,8 @@ Source : http://intrinsicalgorithm.com/IAonAI/2012/11/ai-architectures-a-culinar
 
 - Firstly, clone the master branch if you want to check the framework example
 - Then copy the ReflexityAI/Assets/Plugins folder in your project to start using it
-- Create a script **MyAI** inheriting from **ReflexityAI** and add it to your GameObject (look the https://github.com/FBast/ReflexityAI/wiki/AI-Componen as file example).
-- Create a script **MyBrain** inheriting from **AIBrainGraph<MyAI>** (look the https://github.com/FBast/ReflexityAI/wiki/AI-Brain as file example).
+- Create a script **MyAI** inheriting from **ReflexityAI** and add it to your GameObject (look at [https://github.com/FBast/ReflexityAI/wiki/AI-Component](AI Component) for example).
+- Create a script **MyBrain** inheriting from **AIBrainGraph<MyAI>** (look at [https://github.com/FBast/ReflexityAI/wiki/AI-Brain](AI Brain) for example).
 - Create a **MyBrain** using Unity contextual menu in your Project view.
 - Add a **DataReaderNode** to fetch fields and properties from your MyAI.
 - Add one or multiple **DataSelectorNode** to select the data from the **DataReaderNode**.
